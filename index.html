@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhafin | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <h2 class="logo">Dhafin<span>.</span></h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="home">
+        <div class="hero-text">
+            <h1>Halo 👋 Aku Dhafin Fadillah</h1>
+            <h2>Frontend Developer</h2>
+            <p>Membangun website modern, responsive, dan interaktif.</p>
+            <button onclick="scrollToContact()">Hire Me</button>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="fade-in">
+    <h2>About Me</h2>
+    
+    <p class="about-text">
+        Saya adalah mahasiswa yang memiliki ketertarikan di bidang Web Development,
+        khususnya Frontend Development. Saya sedang mendalami HTML, CSS, dan JavaScript
+        untuk membangun website yang modern, responsive, dan user-friendly.
+    </p>
+
+    <p class="about-text">
+        Saya memiliki semangat belajar yang tinggi, mampu bekerja secara individu maupun tim,
+        serta selalu berusaha meningkatkan kemampuan melalui proyek dan latihan mandiri.
+        Tujuan saya adalah menjadi Web Developer profesional dan berkontribusi
+        dalam membangun solusi digital yang bermanfaat.
+    </p>
+    </section>
+
+    <!-- Skills -->
+   <section id="skills" class="fade-in">
+    <h2>My Skills</h2>
+
+    <div class="skill-container">
+        <div class="skill-card" onclick="showSkill('html')">HTML</div>
+        <div class="skill-card" onclick="showSkill('css')">CSS</div>
+        <div class="skill-card" onclick="showSkill('js')">JavaScript</div>
+        <div class="skill-card" onclick="showSkill('ui')">UI Design</div>
+    </div>
+
+    <!-- Tempat penjelasan muncul -->
+    <div id="skill-description" class="skill-description">
+        Klik salah satu skill untuk melihat penjelasan.
+    </div>
+</section>
+
+    <!-- Projects -->
+    <section id="projects" class="fade-in">
+    <h2>My Projects</h2>
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Website Tugas</h3>
+            <p>Website responsive menggunakan HTML & CSS.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Landing Page</h3>
+            <p>Desain modern dengan animasi interaktif.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Website Konsultan Perizinan Bekasi</h3>
+            <p>
+                Website company profile yang dibangun menggunakan WordPress.
+                Menyediakan informasi layanan perizinan dan form kontak klien.
+            </p>
+            <a href="https://konsultanperizinanbekasi.com/" 
+               target="_blank" 
+               class="project-btn">
+               Lihat Website
+            </a>
+        </div>
+
+    </div>
+</section>
+    <!-- Contact -->
+    <section id="contact" class="fade-in">
+        <h2>Contact Me</h2>
+        <p>Email: dhafinfadillah00@gmail.com</p>
+        <p>No Telepon: 081992573710</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Fin. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
